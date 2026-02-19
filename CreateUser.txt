@@ -1,0 +1,31 @@
+Opret en admin
+
+fetch('/api/users', {
+  method: 'POST',
+  headers: {'Content-Type': 'application/json'},
+  body: JSON.stringify({
+    username: 'admin',
+    email: 'admin@example.com',
+    password: 'supersecret',
+    is_admin: true
+  })
+})
+  .then(r => r.json())
+  .then(console.log)
+  .catch(console.error);
+
+--------------------------------------------------------------
+Opret en bruger
+
+fetch('/api/users', {
+  method: 'POST',
+  headers: {'Content-Type': 'application/json'},
+  body: JSON.stringify({
+    username: 'anyuser',
+    email: 'anyuser@email.com',
+    password: 'anypassword',
+  })
+})
+  .then(r => r.json())
+  .then(console.log)
+  .catch(console.error);
