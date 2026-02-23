@@ -1,123 +1,65 @@
-# 🛒 Full Stack E-commerce Application
+# Full Stack E-commerce Application
 
-A modern full-stack e-commerce application built with:
-
-- React (Vite)
-- Flask (Python)
-- REST API architecture
-- SQLAlchemy
-- JWT-style authentication flow
-- TailwindCSS
-- Axios
-
-This project demonstrates structured backend architecture, API-driven frontend development, authentication flows, and scalable component-based UI design.
+A modern full-stack e-commerce platform built to demonstrate structured API architecture, authentication flows, and scalable frontend design.
 
 ---
 
-## 🚀 Features
+## Architecture Overview
 
-- User authentication (login / registration)
-- Product browsing and detail views
-- Cart functionality
-- Favorites system
-- Protected routes
-- API health checks
-- Unit tests (backend)
+The application is split into a decoupled frontend and backend:
 
----
+- **Frontend:** React (Vite) with component-based architecture and protected routing  
+- **Backend:** Flask with modular REST API structure  
+- **Database:** Relational modeling using SQLAlchemy  
+- **Authentication:** JWT-based flow with protected endpoints  
+- **Testing:** Pytest for backend validation  
 
-## 🧱 Tech Stack
-
-### 🎨 Frontend
-- React (Vite)
-- React Router
-- Axios
-- TailwindCSS
-- Component-based architecture
-
-### ⚙ Backend
-- Flask
-- RESTful API structure
-- SQLAlchemy
-- Modular route architecture
-- Pytest for testing
+The focus of this project was clean separation of concerns, scalable folder structure, and API-driven frontend integration.
 
 ---
 
-## ⚙ Installation & Setup
+## Core Features
 
-### 1️⃣ Backend (Flask)
-
-```bash
-cd backend
-python -m venv .venv
-.venv\Scripts\activate   # Windows
-pip install -r requirements.txt
-python app.py
-```
-
-Backend runs on:
-
-```
-http://localhost:5000
-```
+- User authentication (register / login)  
+- Protected routes  
+- Product browsing and detail pages  
+- Cart system  
+- Favorites system  
+- Backend health checks  
+- Unit testing (backend)  
 
 ---
 
-### 2️⃣ Frontend (React)
+## Tech Stack
 
-```bash
-cd frontend
-npm install
-npm run dev
-```
+### Frontend
 
-Frontend runs on:
+- React (Vite)  
+- React Router  
+- Axios  
+- TailwindCSS  
 
-```
-http://localhost:5173
-```
+### Backend
 
----
-
-## 🔐 Demo Credentials
-
-Username:
-```
-demo
-```
-
-Password:
-```
-secret
-```
+- Flask  
+- RESTful API design  
+- SQLAlchemy  
+- Modular routing  
+- Pytest  
 
 ---
 
-## 🧪 Running Tests
+## Key Technical Focus
 
-```bash
-cd backend
-pytest
-```
-
----
-
-## 📌 Purpose
-
-This project was developed as a full-stack project and demonstrates:
-
-- Clean architecture principles
-- Separation of concerns
-- API-driven development
-- State management in React
-- Authentication handling
-- Scalable folder structure
+- API-first development  
+- State handling in React  
+- Authentication lifecycle management  
+- Relational data modeling  
+- Clean and maintainable project structure  
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Sebastian Dehlsen**  
-Software Developer | React · TypeScript · Node.js · Python  
-GitHub: https://github.com/sebastiandehlsen
+Full Stack Developer – React · TypeScript · Python · Node.js
