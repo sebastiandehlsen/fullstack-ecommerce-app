@@ -105,7 +105,7 @@ pytest
 
 ## 📌 Purpose
 
-This project was developed as a full-stack examination project and demonstrates:
+This project was developed as a full-stack project and demonstrates:
 
 - Clean architecture principles
 - Separation of concerns
